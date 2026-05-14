@@ -1,35 +1,83 @@
-# Automação do site [LUMA](https://magento.softwaretestingboard.com/)
+# Automação de Testes Web - LUMA
 
-Este projeto tem como objetivo automatizar e testar funcionalidades do LUMA de forma prática e eficiente, usando **Python**, **Selenium** e **behave**. Ele simula interações reais no navegador para validar comportamentos e garantir que tudo funcione como esperado.
+Projeto de automação de testes web no site [LUMA](https://magento.softwaretestingboard.com/) desenvolvido com Python, Selenium e Behave.
 
----
+O objetivo deste projeto é validar funcionalidades importantes do sistema por meio de testes automatizados com abordagem BDD, simulando interações reais do usuário no navegador.
 
-## 🚀 Tecnologias utilizadas
+## Tecnologias utilizadas
 
-- [Python 3](https://www.python.org/)
-- [Selenium](https://www.selenium.dev/)
-- [behave](https://behave.readthedocs.io/en/latest/)
-- Ambiente virtual com `venv`
+- Python 3
+- Selenium WebDriver
+- Behave
+- BDD
+- Ambiente virtual com venv
 
----
+## Funcionalidades automatizadas
 
-## 📦 Instalação
+- Login de usuário
+- Carrinho de compras
+- Página de ofertas
+- Página de produtos
+- Minha conta
 
-1. **Clone o repositório:**
+## Instalação
 
+### 1. Clone o repositório
 ```bash
-git clone https://github.com/hudney-fsbrito/Projeto-final-LUMA-Simulando-ciclos-de-testes.git
+git clone https://github.com/Pablodamatta/automacao-luma-selenium-behave.git
+cd automacao-luma-selenium-behave
 ```
 
-2. **Crie e ative o ambiente venv**
+### 2. Crie e ative o ambiente virtual
 
+#### No Windows (PowerShell)
 ```bash
 python -m venv venv
-.venv\Scripts\activate
+.\venv\Scripts\activate
 ```
 
-3. **Instalação das dependências**
+#### No Git Bash
+```bash
+python -m venv venv
+source venv/Scripts/activate
+```
 
+### 3. Instale as dependências
 ```bash
 pip install -r requirements.txt
 ```
+
+## Execução dos testes
+
+Para executar todos os cenários:
+```bash
+behave
+```
+
+Para executar uma feature específica:
+```bash
+behave features/carrinho.feature
+```
+
+## Estrutura do projeto
+
+```bash
+features/
+pages/
+steps/
+drivers/
+helpers/
+```
+
+## Boas práticas aplicadas
+
+- Estrutura organizada por responsabilidades
+- Reutilização de código com Page Objects
+- Escrita de cenários em BDD
+- Automação voltada para validação funcional
+
+## Autor
+
+Pablo Da Matta  
+[LinkedIn](https://linkedin.com/in/pablo-damatta)  
+[GitHub](https://github.com/Pablodamatta)
